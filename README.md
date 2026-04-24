@@ -1,0 +1,2 @@
+# SeaBattle
+Terminal game
